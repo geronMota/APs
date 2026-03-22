@@ -5,6 +5,6 @@ Feature: Preencher todos os campos do formulario
     When preencher os campos do formulario com
       | nome  | Jefferson           |
       | email | jefferson@email.com |
-      | phone | 75991513122         |
+      | phone | 75999599192         |
       | msg   | Testando tabela     |
     Then a validacao ficara <Resultado>
